@@ -53,16 +53,6 @@
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" />
 </div>
 
-## 🚀 &nbsp;Featured Projects
-
-<div align="center">
-
-<a href="https://github.com/Minsu-Agrahari/prettier-cm">
-  <img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=Minsu-Agrahari&repo=prettier-cm&theme=tokyonight&hide_border=true&bg_color=0D1117" />
-</a>
-
-</div>
-
 <div align="center">
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" />
 </div>
